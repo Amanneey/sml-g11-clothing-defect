@@ -46,3 +46,9 @@ Detection performance is low. The test set has few boxes (for example, 2 for `fa
 ## License
 
 Code: AGPL-3.0 (see `LICENSE`). Images: CC BY 4.0, as stated above.
+
+#Contributors 
+-
+-
+-
+- Irshad Arzuaman (5003241198)
