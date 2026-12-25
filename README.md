@@ -48,7 +48,7 @@ Detection performance is low. The test set has few boxes (for example, 2 for `fa
 Code: AGPL-3.0 (see `LICENSE`). Images: CC BY 4.0, as stated above.
 
 #Contributors 
--
+- Ekkel Giant Levi Hutasoit (5003241108)
 -
 - Jadyne Vincentia Ulibasa (5003241151)
 - Irshad Arzuaman (5003241198)
