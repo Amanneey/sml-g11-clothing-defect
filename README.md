@@ -50,5 +50,5 @@ Code: AGPL-3.0 (see `LICENSE`). Images: CC BY 4.0, as stated above.
 #Contributors 
 -
 -
--
+- Jadyne Vincentia Ulibasa (5003241151)
 - Irshad Arzuaman (5003241198)
